@@ -1,78 +1,127 @@
-# PrivacyPy Wiki
+securedf: Secure Data Privacy Framework for Python Data Scientists
+======================================================================
 
-Welcome to the PrivacyPy Wiki! This wiki serves as a comprehensive guide to understanding and using the PrivacyPy package for secure data privacy in Python.
+.. image:: https://img.shields.io/github/stars/DeependraVerma/SecuPy-Secure-Data-Privacy-Framework-for-Python-Data-Scientists.svg
+    :target: https://github.com/DeependraVerma/SecuPy-Secure-Data-Privacy-Framework-for-Python-Data-Scientists/stargazers
 
-## Table of Contents
+.. image:: https://img.shields.io/github/license/DeependraVerma/SecuPy-Secure-Data-Privacy-Framework-for-Python-Data-Scientists.svg
+    :target: https://github.com/DeependraVerma/SecuPy-Secure-Data-Privacy-Framework-for-Python-Data-Scientists/blob/main/LICENSE
 
-1. [Introduction](#introduction)
-2. [Installation](#installation)
-3. [Dependencies](#dependencies)
-4. [Usage](#usage)
-5. [Methods](#methods)
-6. [Examples](#examples)
-7. [Contributing](#contributing)
-8. [License](#license)
-9. [Contact Information](#contact-information)
+securedf is an all-in-one Python package designed to address data privacy and security concerns for data scientists. Developed by `Deependra Verma <https://www.linkedin.com/in/deependra-verma-data-science/>`__, secure-learn offers robust encryption, anonymization, and access control tools, ensuring the confidentiality and integrity of sensitive data.
 
-## Introduction
+Introduction
+------------
 
-PrivacyPy is a Python package designed to address data privacy and security concerns for data scientists. It provides tools for encryption, anonymization, and access control, ensuring the confidentiality and integrity of sensitive data.
+securedf: Your all-in-one Python package for robust data privacy and security. Encrypt, anonymize, and control access to sensitive data effortlessly.
 
-## Installation
+Features
+--------
 
-To install PrivacyPy, you can use pip:
+securedf provides the following key methods:
 
-```bash
-pip install PrivacyPy
-```
+- ``encrypt_data(data)``: Encrypts sensitive data to ensure confidentiality.
+- ``decrypt_data(encrypted_data)``: Decrypts encrypted data to its original form.
+- ``anonymize_data(data, columns_to_anonymize)``: Anonymizes specific columns in a DataFrame.
+- ``add_role(role_name, permissions)``: Adds a new role with associated permissions to the access control system.
+- ``check_permission(role_name, permission)``: Checks if a role has the specified permission.
 
-Alternatively, you can clone the GitHub repository and install from the source:
+Installation
+------------
 
-```bash
-git clone https://github.com/DeependraVerma/SecuPy-Secure-Data-Privacy-Framework-for-Python-Data-Scientists.git
-cd SecuPy-Secure-Data-Privacy-Framework-for-Python-Data-Scientists
-python setup.py install
-```
+To install securedf, simply run:
 
-## Dependencies
+.. code-block:: bash
 
-PrivacyPy relies on the following dependencies:
-- `pandas>=1.0.0`
-- `faker>=8.0.0`
-- `cryptography>=3.0`
+    pip install securedf
 
-## Usage
+Alternatively, you can clone the GitHub repository:
 
-PrivacyPy provides methods for encrypting data, anonymizing data, and controlling access to data. You can use these methods to ensure data privacy and compliance with regulations such as GDPR, HIPAA, etc.
+.. code-block:: bash
 
-## Methods
+    git clone https://github.com/DeependraVerma/SecuPy-Secure-Data-Privacy-Framework-for-Python-Data-Scientists.git
+    cd SecuPy-Secure-Data-Privacy-Framework-for-Python-Data-Scientists
+    python setup.py install
 
-PrivacyPy offers the following key methods:
+Dependencies
+------------
 
-- `encrypt_data(data)`: Encrypts sensitive data to ensure confidentiality.
-- `decrypt_data(encrypted_data)`: Decrypts encrypted data to its original form.
-- `anonymize_data(data, columns_to_anonymize)`: Anonymizes specific columns in a DataFrame.
-- `add_role(role_name, permissions)`: Adds a new role with associated permissions to the access control system.
-- `check_permission(role_name, permission)`: Checks if a role has the specified permission.
+securedf relies on the following dependencies:
 
-## Examples
+- ``pandas>=1.0.0``
+- ``faker>=8.0.0``
+- ``cryptography>=3.0``
 
-PrivacyPy can be used in various data science scenarios, including healthcare data analysis, financial data processing, user authentication systems, and research collaborations with external parties. Check out the examples in the README.md file for more details.
+Usage
+-----
 
-## Contributing
+Import the package:
 
-Contributions to PrivacyPy are welcome! Whether it's fixing bugs, adding new features, or improving documentation, your contributions help make PrivacyPy better for everyone. Check out our [Contributing Guidelines](https://github.com/DeependraVerma/SecuPy-Secure-Data-Privacy-Framework-for-Python-Data-Scientists/blob/main/CONTRIBUTING.md) to get started.
+.. code-block:: python
 
-## License
+    from PrivacyPy import DataPrivacyFramework
 
-PrivacyPy is licensed under the [MIT License](https://github.com/DeependraVerma/SecuPy-Secure-Data-Privacy-Framework-for-Python-Data-Scientists/blob/main/LICENSE). See the LICENSE file for details.
+Initialize PrivacyPy with encryption key:
 
-## Contact Information
+.. code-block:: python
 
-For any questions, suggestions, or feedback, feel free to contact the author:
+    encryption_key = "your_encryption_key"
+    privacy_framework = DataPrivacyFramework(encryption_key)
 
-- **Name:** Deependra Verma
-- **Email:** deependra.verma00@gmail.com
-- **LinkedIn:** [Deependra Verma](https://www.linkedin.com/in/deependra-verma-data-science/)
-- **GitHub Profile:** [DeependraVerma](https://github.com/DeependraVerma)
-- **Portfolio:** [Deependra's Portfolio](https://deependradatascience-productportfolio.netlify.app/)
+Anonymize sensitive columns (Name, Email):
+
+.. code-block:: python
+
+    anonymized_df = privacy_framework.anonymize_data(data, ['Name', 'Email'])
+
+Encrypt entire DataFrame:
+
+.. code-block:: python
+
+    encrypted_df = privacy_framework.encrypt_data(anonymized_df)
+    print("Encrypted DataFrame:")
+    print(encrypted_df)
+
+Users Benefit
+-------------
+
+securedf empowers data scientists with the following benefits:
+
+- **Data Confidentiality:** Encrypt sensitive data to prevent unauthorized access.
+- **Anonymization:** Anonymize personally identifiable information for privacy protection.
+- **Access Control:** Control data access based on user roles and permissions.
+- **Compliance:** Ensure compliance with data protection regulations (e.g., GDPR, HIPAA).
+
+Use Cases
+---------
+
+securedf can be used in various data science scenarios, including:
+
+- Healthcare data analysis
+- Financial data processing
+- User authentication systems
+- Research collaborations with external parties
+
+Invitation for Contribution
+---------------------------
+
+Contributions to securedf are welcome! To contribute, follow these steps:
+
+1. Fork the repository on GitHub.
+2. Clone the forked repository to your local machine.
+3. Create a new branch for your changes.
+4. Make your modifications and improvements.
+5. Test your changes to ensure they work as expected.
+6. Commit your changes and push them to your forked repository.
+7. Submit a pull request to the original repository.
+
+We welcome contributions from the community! Whether it's fixing bugs, adding new features, or improving documentation, your contributions help make XplainML better for everyone. Check out our `Contributing Guidelines <https://github.com/DeependraVerma/SecuPy-Secure-Data-Privacy-Framework-for-Python-Data-Scientists/wiki>`__ to get started.
+
+License
+-------
+
+securedf is licensed under the `MIT License <https://github.com/DeependraVerma/SecuPy-Secure-Data-Privacy-Framework-for-Python-Data-Scientists/blob/main/LICENSE>`__. See the `LICENSE <https://github.com/DeependraVerma/SecuPy-Secure-Data-Privacy-Framework-for-Python-Data-Scientists/blob/main/LICENSE>`__ file for details.
+
+About the Author
+----------------
+
+`Email <mailto:deependra.verma00@gmail.com>`__ | `LinkedIn <https://www.linkedin.com/in/deependra-verma-data-science/>`__ | `GitHub <https://github.com/DeependraVerma>`__ | `Portfolio <https://deependradatascience-productportfolio.netlify.app/>`__
